@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Method Seller Genius - Premium Creator Marketplace for Strategies & Guides</title>
+  <meta name="description" content="Unlock, buy, sell, and master elite methods, coding pipelines, automated trading strategies, speedrunning routes, and focus formulas. Built for Creators and Buyers alike.">
+  
+  <!-- CSS Link -->
+  <link rel="stylesheet" href="style.css">
+  
+  <!-- FontAwesome for Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- Responsive Glowing Header -->
+  <header class="app-header">
+    <div class="logo" onclick="window.location.hash = '#marketplace'">
+      <i class="fas fa-brain"></i>
+      <span>Method Seller Genius</span>
+    </div>
+
+    <!-- Central Navigation -->
+    <nav class="nav-links">
+      <button class="nav-btn" data-route="#marketplace" id="nav-marketplace-btn">
+        <i class="fas fa-store"></i> Marketplace
+      </button>
+      <button class="nav-btn" data-route="#dashboard" id="nav-dashboard-btn">
+        <i class="fas fa-chart-line"></i> Dashboard
+      </button>
+      <button class="nav-btn" data-route="#chat" id="nav-chat-btn">
+        <i class="fas fa-comments"></i> Chat
+      </button>
+    </nav>
+
+    <!-- Right-aligned CTA Action -->
+    <div style="display: flex; align-items: center; gap: 20px;">
+      <button class="nav-btn accent-btn" data-route="#creator" id="nav-create-btn">
+        <i class="fas fa-plus"></i> Create Method
+      </button>
+      <div style="display: flex; align-items: center; gap: 8px; border-left: 1px solid var(--glass-border); padding-left: 20px;">
+        <span style="font-size: 13px; font-weight: 500;">DevGenius</span>
+        <div style="width: 32px; height: 32px; border-radius: 50%; background: var(--accent-gradient); display: flex; align-items: center; justify-content: center; font-weight: bold; font-size: 12px; color: #0a0813;">
+          DG
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Application Central View Mount -->
+  <main id="app-content" class="app-container">
+    <!-- Loaded dynamically by app.js router -->
+  </main>
+
+  <!-- Notification Toast Shell -->
+  <div id="toast-container" class="notification-toast"></div>
+
+  <!-- Entry Script Module -->
+  <script type="module" src="js/app.js"></script>
+
+</body>
+</html>
